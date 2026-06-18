@@ -1,0 +1,29 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../app/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Product {
+  id              Int      @id @default(autoincrement())
+  orderNo         Int      @unique
+  articleEn       String
+  articleCs       String?
+  descriptionEn   String?
+  descriptionCs   String?
+  material        String?
+  finish          String?
+  color           String?
+  imageFilename   String?
+  installPdf1En   String?
+  installPdf1Cs   String?
+  installPdf2En   String?
+  installPdf2Cs   String?
+  cadUrl3d        String?
+  cadUrl2d        String?
+  status          String?
+  createdAt       DateTime @default(now())
+}

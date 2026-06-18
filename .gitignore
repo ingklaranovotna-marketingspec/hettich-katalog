@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+/app/generated/prisma
+
+# product images — only demo images for first 5 products are committed
+/public/images/*
+!/public/images/BohrschabloneMultiBlue_shop.jpg
+!/public/images/HDY02809_shop.jpg
+!/public/images/HDY02813_shop.jpg
+!/public/images/EF_Magnetschn_M74_GP15_b_shop.jpg
